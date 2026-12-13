@@ -29,6 +29,7 @@ Professional Experience
 
 <h1 id="publications"> Publications</h1>
 
+- **Hu Y.,** Zhou, Z., Deng, Y., Lin, Y., Zhou, W., Wang, X., Cui, C. (2026). A microphysical dissection of the local diabatic feedback on Mei-yu fronts. *Journal of Geophysical Research: Atmospheres*, 131(23), e2026JD047168. https://doi.org/10.1029/2026JD047168
 - **Hu Y.,** Y. Lin, Y. Deng, J. Bao. (2023). Summer extreme rainfall over the middle and lower reaches of Yangtze River: Role of synoptic patterns in historical changes and future projections. *Journal of Geophysical Research: Atmospheres*, 128(24). https://doi.org/10.1029/2023JD039608
 - **Hu Y.,** Y. Deng, Y. Lin, Z. Zhou, C. Cui, C. Li, X. Dong. (2022). Indirect effect of diabatic heating on Mei-yu frontogenesis. *Climate Dynamics*, 59(3), 851-868. https://doi.org/10.1007/s00382-022-06159-7
 - **Hu Y.,** Y. Deng, Y. Lin, Z. Zhou, C. Cui, X. Dong. (2021). Dynamics of the spatiotemporal morphology of Mei-yu fronts: an initial survey. *Climate Dynamics*, 56(9), 2715-2728. https://doi.org/10.1007/s00382-020-05619-2
